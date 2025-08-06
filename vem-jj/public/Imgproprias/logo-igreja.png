@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="150" viewBox="0 0 150 150">
+  <style>
+    .church-logo {
+      fill: #D4AF37;
+    }
+    .cross {
+      fill: #D4AF37;
+      stroke: #333;
+      stroke-width: 1;
+    }
+    .text {
+      font-family: Arial, sans-serif;
+      font-size: 12px;
+      fill: #333;
+      text-anchor: middle;
+    }
+  </style>
+  
+  <!-- Círculo de fundo -->
+  <circle cx="75" cy="75" r="70" fill="white" stroke="#D4AF37" stroke-width="2"/>
+  
+  <!-- Igreja estilizada -->
+  <path class="church-logo" d="M75 20 L75 40 L45 40 L45 110 L105 110 L105 40 L75 40"/>
+  
+  <!-- Telhado da igreja -->
+  <path class="church-logo" d="M35 40 L75 15 L115 40"/>
+  
+  <!-- Cruz -->
+  <path class="cross" d="M75 50 L75 90 M60 65 L90 65"/>
+  
+  <!-- Texto -->
+  <text class="text" x="75" y="130">Igreja Presbiteriana do Recreio</text>
+</svg>
